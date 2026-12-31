@@ -1,18 +1,19 @@
 {
-  "versi": "1.7.0",
+  "versi": "1.7.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Lonceng notifikasi: stok habis dan menipis, kedaluwarsa, nota dibatalkan, selisih laci, kiriman, dan ulang tahun pelanggan",
-    "Bisa muncul juga di layar HP atau komputer, dan jenisnya bisa dipilih"
+    "Ikon aplikasi baru: tas belanja berhuruf M di atas bintang emas Mumtazia",
+    "Lonceng emas yang berayun saat ada kabar baru, dan ikon berwarna untuk tiap jenis notifikasi",
+    "Ikon notifikasi baru di bilah atas HP dan layar komputer"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.7.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.7.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.7.0.mumtazia"
+    "berkas": "mumtazia-server-1.7.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.7.0.apk.sandi",
-    "sha256": "6d9650925cf592f6077468891ddee7f4df56d64e122c8d422835b6dd32f679e4"
+    "berkas": "mumtazia-kasir-1.7.1.apk.sandi",
+    "sha256": "6741ddca84d29c6bf91df9a2010dee15265b5645d62d504d072e453b8a40d939"
   }
 }
