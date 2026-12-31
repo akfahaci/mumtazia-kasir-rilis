@@ -1,19 +1,19 @@
 {
-  "versi": "1.17.0",
+  "versi": "1.18.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Versi Offline memakai lisensi: semua fitur terbuka 14 hari pertama, lalu penjualan baru membutuhkan kode lisensi. Data, laporan, dan cadangan tetap bisa dibuka",
-    "Halaman baru Lisensi di menu Lainnya: pilih paket bulanan, tahunan, atau selamanya, lalu tempel atau pindai kodenya. Satu kode untuk satu toko, di semua perangkatnya",
-    "Versi server tidak memakai lisensi ini"
+    "Versi server bisa disewakan: pengelola membuat toko pelanggan di menu Lainnya, Toko pelanggan. Tiap toko punya alamat, akun, dan database sendiri",
+    "Masa coba 14 hari, paket bulanan dan tahunan. Saat habis hanya penjualan baru yang berhenti, dan toko pelanggan diingatkan sejak 7 hari sebelumnya",
+    "Versi server: file cadangan yang dipulihkan diperiksa lebih ketat"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.17.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.18.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.17.0.mumtazia"
+    "berkas": "mumtazia-server-1.18.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.17.0.apk.sandi",
-    "sha256": "99eb766136fc669715916a5a85ea0272366f5808b5916482ae84ad68d27d5e00"
+    "berkas": "mumtazia-kasir-1.18.0.apk.sandi",
+    "sha256": "1e1bd3f14d494fa14a7d64ef7f86bfc16b57e7cbb7f0cf8283d4db4449467f8e"
   }
 }
