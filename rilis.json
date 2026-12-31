@@ -1,19 +1,20 @@
 {
-  "versi": "1.4.0",
+  "versi": "1.5.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Cadangan otomatis ke Google Drive Anda sendiri, dan pulihkan langsung dari sana",
-    "Dashboard menjadi halaman pertama untuk pemilik dan kepala cabang",
-    "Grafik baru: per jam dibanding kemarin, 7 hari, 30 hari, 12 bulan, cara bayar, terlaris, dan per cabang"
+    "Member dengan poin: didapat setiap belanja, ditukar menjadi potongan, dan tertulis di struk",
+    "Kartu member ber-barcode, tingkat Silver, Gold, dan Platinum, serta diskon member yang bisa diatur",
+    "Data pelanggan lebih lengkap: alamat, tanggal lahir, catatan, dan riwayat poin",
+    "Belanja member di dashboard dan laporan"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.4.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.5.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.4.0.mumtazia"
+    "berkas": "mumtazia-server-1.5.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.4.0.apk.sandi",
-    "sha256": "8637a22436d90b161ad41df94b5029c071b27292727b9b8b1002a612d7d9bbe7"
+    "berkas": "mumtazia-kasir-1.5.0.apk.sandi",
+    "sha256": "5b63be235b68cebf33711c557f31a16918f8ba2ea17edf40e0e125001ba0ff15"
   }
 }
