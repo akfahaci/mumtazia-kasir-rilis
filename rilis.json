@@ -1,21 +1,19 @@
 {
-  "versi": "1.10.0",
+  "versi": "1.10.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Meja: lihat meja yang terisi, simpan pesanan per meja, dan gabungkan jadi satu nota",
-    "Catat makan di tempat atau bawa pulang di nota dan struk",
-    "Pembayaran dengan kartu debit atau kredit",
-    "Daftar menu dan harga untuk dicetak, disimpan sebagai PDF, atau dikirim",
-    "Versi server: kartu QR per meja, dan pembeli memesan sendiri dari HP"
+    "Cetak barcode barang di stiker A4, label gulung, atau printer struk Bluetooth",
+    "Buatkan barcode untuk barang yang belum punya",
+    "Kata-kata di aplikasi sekarang netral, untuk semua kalangan"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.10.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.10.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.10.0.mumtazia"
+    "berkas": "mumtazia-server-1.10.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.10.0.apk.sandi",
-    "sha256": "9a2c034cfe836c7e5cc3c9d883149acafdd46a800aac39c106c383f9c0f8c769"
+    "berkas": "mumtazia-kasir-1.10.1.apk.sandi",
+    "sha256": "e98758d5fa6ee06f16d2f5f731d8961768651460da8e5feae11e5ab8a86b2867"
   }
 }
