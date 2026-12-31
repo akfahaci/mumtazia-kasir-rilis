@@ -1,19 +1,19 @@
 {
-  "versi": "1.3.0",
+  "versi": "1.4.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Menu Dashboard: omzet, laba, grafik 7 hari, dan hal yang perlu perhatian dalam satu layar",
-    "Cadangan otomatis setiap 1 jam, lengkap dengan cara memulihkannya",
-    "Versi server: salinan cadangan ke folder kedua, misalnya disk lain atau Google Drive"
+    "Cadangan otomatis ke Google Drive Anda sendiri, dan pulihkan langsung dari sana",
+    "Dashboard menjadi halaman pertama untuk pemilik dan kepala cabang",
+    "Grafik baru: per jam dibanding kemarin, 7 hari, 30 hari, 12 bulan, cara bayar, terlaris, dan per cabang"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.3.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.4.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.3.0.mumtazia"
+    "berkas": "mumtazia-server-1.4.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.3.0.apk.sandi",
-    "sha256": "e513a10a63d2f781035815783593738af59ff4def6a88fe8cfc34c175a971041"
+    "berkas": "mumtazia-kasir-1.4.0.apk.sandi",
+    "sha256": "8637a22436d90b161ad41df94b5029c071b27292727b9b8b1002a612d7d9bbe7"
   }
 }
