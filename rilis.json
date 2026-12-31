@@ -1,18 +1,19 @@
 {
-  "versi": "1.11.2",
+  "versi": "1.12.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Cadangan otomatis di perangkat dibatasi 7 file, dan yang lama terhapus sendiri",
-    "Jumlahnya bisa dipilih di Cadangan data: 3, 7, 14, atau 30 file"
+    "Shift karyawan: jadwal mingguan, salin pekan lalu, putar shift, libur, izin, sakit, dan cuti",
+    "Absen masuk dan pulang, dengan catatan terlambat dan lembur",
+    "Laporan kehadiran dan jadwal yang bisa dicetak atau dibagikan"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.11.2.mumtazia"
+    "berkas": "mumtazia-lokal-1.12.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.11.2.mumtazia"
+    "berkas": "mumtazia-server-1.12.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.11.2.apk.sandi",
-    "sha256": "eeeb2b7906d9f70ffbe4497560a9302d2cfddd208417fadc50dc5249e72bbb35"
+    "berkas": "mumtazia-kasir-1.12.0.apk.sandi",
+    "sha256": "1c48fea24a8ecc6cb72ca8daebfa34cf7214ae53c0ab95b08556efeb43500b62"
   }
 }
