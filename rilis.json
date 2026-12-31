@@ -1,18 +1,18 @@
 {
-  "versi": "1.11.1",
+  "versi": "1.11.2",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Sambungan Google Drive: bila gagal, aplikasi menyebutkan penyebabnya dan cara memperbaikinya",
-    "Panduan Google Drive kembali bernomor dan mudah dibaca"
+    "Cadangan otomatis di perangkat dibatasi 7 file, dan yang lama terhapus sendiri",
+    "Jumlahnya bisa dipilih di Cadangan data: 3, 7, 14, atau 30 file"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.11.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.11.2.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.11.1.mumtazia"
+    "berkas": "mumtazia-server-1.11.2.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.11.1.apk.sandi",
-    "sha256": "1ccbe14c1d99e35276eb735cc27809c25f6011630f7f5350299542ae26df89ca"
+    "berkas": "mumtazia-kasir-1.11.2.apk.sandi",
+    "sha256": "eeeb2b7906d9f70ffbe4497560a9302d2cfddd208417fadc50dc5249e72bbb35"
   }
 }
