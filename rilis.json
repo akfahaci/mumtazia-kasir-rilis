@@ -1,19 +1,19 @@
 {
-  "versi": "1.9.0",
+  "versi": "1.9.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Cetak laporan di kertas A4 atau F4, simpan sebagai PDF, atau cetak di printer struk",
-    "Sebelas laporan: laba rugi, daftar transaksi, per produk, per kasir, tutup kasir, uang laci, stok, stok menipis, kedaluwarsa, hutang pelanggan, dan hutang ke distributor",
-    "Beberapa laporan bisa dicetak sekaligus, dan tutup kasir bisa langsung dicetak"
+    "Laporan stok menampilkan semua barang, termasuk menu dan jasa yang stoknya tidak dihitung",
+    "Ucapan pembuka di dashboard",
+    "Langkah awal untuk toko baru"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.9.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.9.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.9.0.mumtazia"
+    "berkas": "mumtazia-server-1.9.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.9.0.apk.sandi",
-    "sha256": "621960e20e02abf2dc96e3dbbd8d73fcc0a8e594c023e27fb3726c81c61b1e2a"
+    "berkas": "mumtazia-kasir-1.9.1.apk.sandi",
+    "sha256": "4bfdb1724440426aa99ad1c97029d554db0f8f60fba08461482f6d970c5ccac8"
   }
 }
