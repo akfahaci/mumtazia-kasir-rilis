@@ -1,19 +1,20 @@
 {
-  "versi": "1.18.0",
+  "versi": "1.19.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Versi server bisa disewakan: pengelola membuat toko pelanggan di menu Lainnya, Toko pelanggan. Tiap toko punya alamat, akun, dan database sendiri",
-    "Masa coba 14 hari, paket bulanan dan tahunan. Saat habis hanya penjualan baru yang berhenti, dan toko pelanggan diingatkan sejak 7 hari sebelumnya",
-    "Versi server: file cadangan yang dipulihkan diperiksa lebih ketat"
+    "Versi server: pembeli bisa memesan dari rumah lewat HP. Bagikan tautan atau QR toko, tanpa memasang aplikasi dan tanpa akun.",
+    "Pesanan diambil sendiri atau diantar, dengan nama, nomor WhatsApp, alamat, dan lokasi peta bila pembeli mengizinkan.",
+    "Jam buka, ongkos kirim, gratis ongkos kirim, dan belanja paling sedikit diatur di Lainnya, Toko online.",
+    "Pembeli melihat keadaan pesanannya, bisa membatalkan sebelum diterima, dan bisa membayar dengan QRIS toko."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.18.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.19.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.18.0.mumtazia"
+    "berkas": "mumtazia-server-1.19.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.18.0.apk.sandi",
-    "sha256": "1e1bd3f14d494fa14a7d64ef7f86bfc16b57e7cbb7f0cf8283d4db4449467f8e"
+    "berkas": "mumtazia-kasir-1.19.0.apk.sandi",
+    "sha256": "edd4bd1a72fd0fb2edc9adce5935edcc534579a95eee6dc136163166cd743f72"
   }
 }
