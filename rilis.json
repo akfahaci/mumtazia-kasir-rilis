@@ -1,19 +1,18 @@
 {
-  "versi": "1.6.0",
+  "versi": "1.6.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Poin bisa dipakai membayar: tombol Poin di layar pembayaran, sisanya dengan cara lain",
-    "Pesanan GoFood, GrabFood, ShopeeFood, dan aplikasi lain: harga khusus dan nomor pesanan",
-    "Komisi aplikasi mengurangi laba, dan uang yang belum cair bisa dipantau serta dicatat"
+    "Stok tidak bisa minus: penjualan yang melebihi stok ditolak, juga saat dua kasir menjual barang yang sama",
+    "Sesudah pembaruan, aplikasi langsung lanjut tanpa keluar dan masuk lagi; isi keranjang tetap ada"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.6.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.6.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.6.0.mumtazia"
+    "berkas": "mumtazia-server-1.6.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.6.0.apk.sandi",
-    "sha256": "5746d1019d7e3399351dd37511830f7cdb5b58ecb38e3be93035ec30b54e54a8"
+    "berkas": "mumtazia-kasir-1.6.1.apk.sandi",
+    "sha256": "96f0f46a2856f5f1aaa4d79f3d4c389e17a65de0074db22c39ac5c8b31db2a64"
   }
 }
