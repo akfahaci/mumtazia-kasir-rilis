@@ -1,19 +1,20 @@
 {
-  "versi": "1.10.1",
+  "versi": "1.11.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Cetak barcode barang di stiker A4, label gulung, atau printer struk Bluetooth",
-    "Buatkan barcode untuk barang yang belum punya",
-    "Kata-kata di aplikasi sekarang netral, untuk semua kalangan"
+    "Pembukuan: arus kas, buku kas, neraca, neraca saldo, dan buku besar yang terisi sendiri dari kasir",
+    "Catat biaya dan uang yang tidak lewat laci, seperti sewa, gaji, modal, pinjaman, dan pembelian alat",
+    "Foto nota untuk biaya dan belanja barang",
+    "Cocokkan mutasi rekening bank (CSV) dengan catatan di aplikasi"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.10.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.11.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.10.1.mumtazia"
+    "berkas": "mumtazia-server-1.11.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.10.1.apk.sandi",
-    "sha256": "e98758d5fa6ee06f16d2f5f731d8961768651460da8e5feae11e5ab8a86b2867"
+    "berkas": "mumtazia-kasir-1.11.0.apk.sandi",
+    "sha256": "126ba80fd24414ba2da332942b90093c7c43d4ab3417151562cb133a51353621"
   }
 }
