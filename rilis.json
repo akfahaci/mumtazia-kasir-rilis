@@ -1,19 +1,19 @@
 {
-  "versi": "1.8.0",
+  "versi": "1.9.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Pilih jenis usaha: sembako, warung makan, kafe, pakaian, apotek, bangunan, bengkel, laundry, dan lainnya",
-    "Barang contoh, saran kategori, dan contoh isian mengikuti jenis usahanya",
-    "Barang contoh bisa ditambah kapan saja dan dihapus sekaligus sesudah selesai mencoba"
+    "Cetak laporan di kertas A4 atau F4, simpan sebagai PDF, atau cetak di printer struk",
+    "Sebelas laporan: laba rugi, daftar transaksi, per produk, per kasir, tutup kasir, uang laci, stok, stok menipis, kedaluwarsa, hutang pelanggan, dan hutang ke distributor",
+    "Beberapa laporan bisa dicetak sekaligus, dan tutup kasir bisa langsung dicetak"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.8.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.9.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.8.0.mumtazia"
+    "berkas": "mumtazia-server-1.9.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.8.0.apk.sandi",
-    "sha256": "63cf039432e9f428fecb1fb3394c15df685146a81df08b37e8d677e2b889ba99"
+    "berkas": "mumtazia-kasir-1.9.0.apk.sandi",
+    "sha256": "621960e20e02abf2dc96e3dbbd8d73fcc0a8e594c023e27fb3726c81c61b1e2a"
   }
 }
