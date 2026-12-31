@@ -1,18 +1,19 @@
 {
-  "versi": "1.16.2",
+  "versi": "1.17.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Satuan produk dipilih dari daftar, dengan satuan yang cocok untuk jenis usaha Anda di urutan atas",
-    "Halaman baru Satuan, kategori, merek di menu Lainnya: tambah, ganti nama, gabungkan, atau hapus sendiri. Produk yang memakainya ikut berganti"
+    "Versi Offline memakai lisensi: semua fitur terbuka 14 hari pertama, lalu penjualan baru membutuhkan kode lisensi. Data, laporan, dan cadangan tetap bisa dibuka",
+    "Halaman baru Lisensi di menu Lainnya: pilih paket bulanan, tahunan, atau selamanya, lalu tempel atau pindai kodenya. Satu kode untuk satu toko, di semua perangkatnya",
+    "Versi server tidak memakai lisensi ini"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.16.2.mumtazia"
+    "berkas": "mumtazia-lokal-1.17.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.16.2.mumtazia"
+    "berkas": "mumtazia-server-1.17.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.16.2.apk.sandi",
-    "sha256": "33c93b2d202e792f4a09d40cd36369fca914ab254b81b6b5d174ba913340beec"
+    "berkas": "mumtazia-kasir-1.17.0.apk.sandi",
+    "sha256": "99eb766136fc669715916a5a85ea0272366f5808b5916482ae84ad68d27d5e00"
   }
 }
