@@ -1,18 +1,18 @@
 {
-  "versi": "1.16.1",
+  "versi": "1.16.2",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Logo dan ikon aplikasi baru",
-    "Warna awal aplikasi menjadi biru. Tema lain tetap bisa dipilih di menu Lainnya"
+    "Satuan produk dipilih dari daftar, dengan satuan yang cocok untuk jenis usaha Anda di urutan atas",
+    "Halaman baru Satuan, kategori, merek di menu Lainnya: tambah, ganti nama, gabungkan, atau hapus sendiri. Produk yang memakainya ikut berganti"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.16.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.16.2.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.16.1.mumtazia"
+    "berkas": "mumtazia-server-1.16.2.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.16.1.apk.sandi",
-    "sha256": "12dc3138a7261e37ba87e0973082a19a84accb77624656c10db6bbbe32d52cd2"
+    "berkas": "mumtazia-kasir-1.16.2.apk.sandi",
+    "sha256": "33c93b2d202e792f4a09d40cd36369fca914ab254b81b6b5d174ba913340beec"
   }
 }
