@@ -1,19 +1,21 @@
 {
-  "versi": "1.9.1",
+  "versi": "1.10.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Laporan stok menampilkan semua barang, termasuk menu dan jasa yang stoknya tidak dihitung",
-    "Ucapan pembuka di dashboard",
-    "Langkah awal untuk toko baru"
+    "Meja: lihat meja yang terisi, simpan pesanan per meja, dan gabungkan jadi satu nota",
+    "Catat makan di tempat atau bawa pulang di nota dan struk",
+    "Pembayaran dengan kartu debit atau kredit",
+    "Daftar menu dan harga untuk dicetak, disimpan sebagai PDF, atau dikirim",
+    "Versi server: kartu QR per meja, dan pembeli memesan sendiri dari HP"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.9.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.10.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.9.1.mumtazia"
+    "berkas": "mumtazia-server-1.10.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.9.1.apk.sandi",
-    "sha256": "4bfdb1724440426aa99ad1c97029d554db0f8f60fba08461482f6d970c5ccac8"
+    "berkas": "mumtazia-kasir-1.10.0.apk.sandi",
+    "sha256": "9a2c034cfe836c7e5cc3c9d883149acafdd46a800aac39c106c383f9c0f8c769"
   }
 }
