@@ -1,18 +1,18 @@
 {
-  "versi": "1.6.1",
+  "versi": "1.7.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Stok tidak bisa minus: penjualan yang melebihi stok ditolak, juga saat dua kasir menjual barang yang sama",
-    "Sesudah pembaruan, aplikasi langsung lanjut tanpa keluar dan masuk lagi; isi keranjang tetap ada"
+    "Lonceng notifikasi: stok habis dan menipis, kedaluwarsa, nota dibatalkan, selisih laci, kiriman, dan ulang tahun pelanggan",
+    "Bisa muncul juga di layar HP atau komputer, dan jenisnya bisa dipilih"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.6.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.7.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.6.1.mumtazia"
+    "berkas": "mumtazia-server-1.7.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.6.1.apk.sandi",
-    "sha256": "96f0f46a2856f5f1aaa4d79f3d4c389e17a65de0074db22c39ac5c8b31db2a64"
+    "berkas": "mumtazia-kasir-1.7.0.apk.sandi",
+    "sha256": "6d9650925cf592f6077468891ddee7f4df56d64e122c8d422835b6dd32f679e4"
   }
 }
