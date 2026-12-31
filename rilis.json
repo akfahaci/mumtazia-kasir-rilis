@@ -1,18 +1,19 @@
 {
-  "versi": "1.2.0",
+  "versi": "1.3.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Pembaruan bisa diperiksa dan dipasang dari dalam aplikasi",
-    "Tersedia versi server untuk banyak cabang dengan satu database"
+    "Menu Dashboard: omzet, laba, grafik 7 hari, dan hal yang perlu perhatian dalam satu layar",
+    "Cadangan otomatis setiap 1 jam, lengkap dengan cara memulihkannya",
+    "Versi server: salinan cadangan ke folder kedua, misalnya disk lain atau Google Drive"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.2.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.3.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.2.0.mumtazia"
+    "berkas": "mumtazia-server-1.3.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.2.0.apk.sandi",
-    "sha256": "498d915fde922d4641bc9150dd07b15cae8f2b55a9fbd99402d48574869d9d38"
+    "berkas": "mumtazia-kasir-1.3.0.apk.sandi",
+    "sha256": "e513a10a63d2f781035815783593738af59ff4def6a88fe8cfc34c175a971041"
   }
 }
