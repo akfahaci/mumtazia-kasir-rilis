@@ -1,20 +1,18 @@
 {
-  "versi": "1.16.0",
+  "versi": "1.16.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Versi server: kasir tetap bisa berjualan saat internet putus. Penjualan disimpan di perangkat, lalu terkirim sendiri setelah tersambung",
-    "Aplikasi Android punya dua cara: Offline (data di HP saja) dan Hybrid (tersambung ke server). Pilih di menu Lainnya, Sambungkan ke server",
-    "Halaman Saat internet putus: penjualan yang belum terkirim, dan penjualan yang harga atau stoknya perlu diperiksa",
-    "Struk 58 mm: nomor nota tidak terpotong lagi"
+    "Logo dan ikon aplikasi baru",
+    "Warna awal aplikasi menjadi biru. Tema lain tetap bisa dipilih di menu Lainnya"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.16.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.16.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.16.0.mumtazia"
+    "berkas": "mumtazia-server-1.16.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.16.0.apk.sandi",
-    "sha256": "2f61dd205c1d3e38b371ecf7f6e728fc511474d929803ab58d8dd36d2281159f"
+    "berkas": "mumtazia-kasir-1.16.1.apk.sandi",
+    "sha256": "12dc3138a7261e37ba87e0973082a19a84accb77624656c10db6bbbe32d52cd2"
   }
 }
