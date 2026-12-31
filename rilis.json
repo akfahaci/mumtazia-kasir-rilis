@@ -1,20 +1,18 @@
 {
-  "versi": "1.11.0",
+  "versi": "1.11.1",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Pembukuan: arus kas, buku kas, neraca, neraca saldo, dan buku besar yang terisi sendiri dari kasir",
-    "Catat biaya dan uang yang tidak lewat laci, seperti sewa, gaji, modal, pinjaman, dan pembelian alat",
-    "Foto nota untuk biaya dan belanja barang",
-    "Cocokkan mutasi rekening bank (CSV) dengan catatan di aplikasi"
+    "Sambungan Google Drive: bila gagal, aplikasi menyebutkan penyebabnya dan cara memperbaikinya",
+    "Panduan Google Drive kembali bernomor dan mudah dibaca"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.11.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.11.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.11.0.mumtazia"
+    "berkas": "mumtazia-server-1.11.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.11.0.apk.sandi",
-    "sha256": "126ba80fd24414ba2da332942b90093c7c43d4ab3417151562cb133a51353621"
+    "berkas": "mumtazia-kasir-1.11.1.apk.sandi",
+    "sha256": "1ccbe14c1d99e35276eb735cc27809c25f6011630f7f5350299542ae26df89ca"
   }
 }
