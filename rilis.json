@@ -1,19 +1,18 @@
 {
-  "versi": "1.14.0",
+  "versi": "1.15.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Warna cerah di semua layar",
-    "Logo dan ikon aplikasi baru: tas belanja putih dengan huruf M berwarna",
-    "Warna layar bisa dipilih di menu Lainnya: Cerah, Gelap, atau Ikuti perangkat"
+    "Pilih tema di menu Lainnya: Hijau, Biru, Toska, Ungu, Merah muda, atau Oranye",
+    "Tiap tema punya layar cerah dan gelap, dan logo di aplikasi ikut menyesuaikan"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.14.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.15.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.14.0.mumtazia"
+    "berkas": "mumtazia-server-1.15.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.14.0.apk.sandi",
-    "sha256": "6901fbc1006d71d14fd2bee1eacf70d868154a7308f063e24887fca3f823fe1a"
+    "berkas": "mumtazia-kasir-1.15.0.apk.sandi",
+    "sha256": "4c547bf4bbda0ac0858336540824070591bdcc98d9d47542c0d83bc0419d7b40"
   }
 }
