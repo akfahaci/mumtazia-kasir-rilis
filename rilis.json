@@ -1,19 +1,20 @@
 {
-  "versi": "1.12.0",
+  "versi": "1.13.0",
   "tanggal": "2026-12-31",
   "catatan": [
-    "Shift karyawan: jadwal mingguan, salin pekan lalu, putar shift, libur, izin, sakit, dan cuti",
-    "Absen masuk dan pulang, dengan catatan terlambat dan lembur",
-    "Laporan kehadiran dan jadwal yang bisa dicetak atau dibagikan"
+    "Tampilan baru di semua layar: huruf, warna, tombol, kartu, dan menu bawah yang lebih enak dilihat",
+    "Barang di kasir berwarna menurut kategorinya, dan cara bayar punya ikon",
+    "Pintasan di dashboard, dan menu Lainnya yang berikon serta dikelompokkan",
+    "Perbaikan: daftar pesanan di kasir kini memakai lebar penuh"
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.12.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.13.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.12.0.mumtazia"
+    "berkas": "mumtazia-server-1.13.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.12.0.apk.sandi",
-    "sha256": "1c48fea24a8ecc6cb72ca8daebfa34cf7214ae53c0ab95b08556efeb43500b62"
+    "berkas": "mumtazia-kasir-1.13.0.apk.sandi",
+    "sha256": "a2e97c4ab74837b958f0b47ffbcb5be4ea575fcb1e774a968413b570256cf127"
   }
 }
