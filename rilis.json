@@ -1,0 +1,18 @@
+{
+  "versi": "1.2.0",
+  "tanggal": "2026-12-31",
+  "catatan": [
+    "Pembaruan bisa diperiksa dan dipasang dari dalam aplikasi",
+    "Tersedia versi server untuk banyak cabang dengan satu database"
+  ],
+  "lokal": {
+    "berkas": "mumtazia-lokal-1.2.0.mumtazia"
+  },
+  "server": {
+    "berkas": "mumtazia-server-1.2.0.mumtazia"
+  },
+  "apk": {
+    "berkas": "mumtazia-kasir-1.2.0.apk.sandi",
+    "sha256": "498d915fde922d4641bc9150dd07b15cae8f2b55a9fbd99402d48574869d9d38"
+  }
+}
