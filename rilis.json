@@ -1,19 +1,18 @@
 {
-  "versi": "1.21.0",
+  "versi": "1.21.1",
   "tanggal": "2027-01-01",
   "catatan": [
-    "Versi Offline: pemilik bisa memantau toko dari HP lain lewat Google Drive. Dashboard, transaksi, laporan, pembukuan, dan stok hanya untuk dilihat.",
-    "Aktifkan di perangkat kasir lewat Lainnya, Pantau dari jauh, lalu pindai atau kirim kodenya ke HP pemilik. Satu HP bisa memantau beberapa toko.",
-    "Data dikirim sekitar setiap 10 menit selama aplikasi kasir terbuka, tersambung internet, dan ada data yang berubah."
+    "Isian stok di formulir produk dipindah ke atas, tepat di bawah harga.",
+    "Stok sekarang bisa diubah langsung dari tombol Ubah di data produk, dan tercatat di riwayat stok."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.21.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.21.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.21.0.mumtazia"
+    "berkas": "mumtazia-server-1.21.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.21.0.apk.sandi",
-    "sha256": "4663ecea84f47c042e0fdf7ced09c4f7ee3e0d000291d80c0c344ccfb9b508b6"
+    "berkas": "mumtazia-kasir-1.21.1.apk.sandi",
+    "sha256": "89b3128e7a06a609968930cf51605d9dffb4151daf820d0a1fe952c865d3f8d3"
   }
 }
