@@ -1,20 +1,18 @@
 {
-  "versi": "1.19.0",
-  "tanggal": "2026-12-31",
+  "versi": "1.19.1",
+  "tanggal": "2027-01-01",
   "catatan": [
-    "Versi server: pembeli bisa memesan dari rumah lewat HP. Bagikan tautan atau QR toko, tanpa memasang aplikasi dan tanpa akun.",
-    "Pesanan diambil sendiri atau diantar, dengan nama, nomor WhatsApp, alamat, dan lokasi peta bila pembeli mengizinkan.",
-    "Jam buka, ongkos kirim, gratis ongkos kirim, dan belanja paling sedikit diatur di Lainnya, Toko online.",
-    "Pembeli melihat keadaan pesanannya, bisa membatalkan sebelum diterima, dan bisa membayar dengan QRIS toko."
+    "Toko pelanggan: harga sewa Hybrid terisi Rp99.000 per bulan atau Rp990.000 per tahun sampai 2 cabang, dengan tambahan untuk tiap cabang berikutnya. Semuanya bisa diubah.",
+    "Tagihan tiap toko dihitung sendiri dari jumlah cabangnya yang aktif."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.19.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.19.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.19.0.mumtazia"
+    "berkas": "mumtazia-server-1.19.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.19.0.apk.sandi",
-    "sha256": "edd4bd1a72fd0fb2edc9adce5935edcc534579a95eee6dc136163166cd743f72"
+    "berkas": "mumtazia-kasir-1.19.1.apk.sandi",
+    "sha256": "e1b03bac90f1d668fc5a4567de6d1d93b2cb8536c292c47195e3072d27145f8b"
   }
 }
