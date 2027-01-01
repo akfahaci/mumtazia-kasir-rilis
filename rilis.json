@@ -1,18 +1,19 @@
 {
-  "versi": "1.19.1",
+  "versi": "1.20.0",
   "tanggal": "2027-01-01",
   "catatan": [
-    "Toko pelanggan: harga sewa Hybrid terisi Rp99.000 per bulan atau Rp990.000 per tahun sampai 2 cabang, dengan tambahan untuk tiap cabang berikutnya. Semuanya bisa diubah.",
-    "Tagihan tiap toko dihitung sendiri dari jumlah cabangnya yang aktif."
+    "Logo toko: pasang, ganti, atau hapus logo sendiri. Versi Offline di Lainnya, Toko, struk, dan QRIS. Versi server di Lainnya, Cabang, struk, dan QRIS, oleh pemilik.",
+    "Logo tampil di kepala aplikasi, struk, laporan, daftar menu, kartu QR, dan halaman pesan pembeli.",
+    "Logo di struk bisa dimatikan di halaman Printer, untuk printer yang tidak bisa mencetak gambar."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.19.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.20.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.19.1.mumtazia"
+    "berkas": "mumtazia-server-1.20.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.19.1.apk.sandi",
-    "sha256": "e1b03bac90f1d668fc5a4567de6d1d93b2cb8536c292c47195e3072d27145f8b"
+    "berkas": "mumtazia-kasir-1.20.0.apk.sandi",
+    "sha256": "6e09fb4bfa65617ca9b3760b94a7f309f024ab78bbb5230d7ce69f0b6da7fb74"
   }
 }
