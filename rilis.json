@@ -1,18 +1,17 @@
 {
-  "versi": "1.22.0",
+  "versi": "1.22.1",
   "tanggal": "2027-01-01",
   "catatan": [
-    "Notifikasi versi baru: muncul di lonceng, dan di layar perangkat bila notifikasi layar diaktifkan. Ketuk untuk melihat isinya dan memperbarui.",
-    "Versi baru diperiksa setiap 6 jam selama aplikasi terbuka, sebelumnya sehari sekali."
+    "Logo toko di struk sekarang berbentuk bulat, di layar maupun hasil cetak. Tulisan panjang dikecilkan supaya tidak terpotong."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.22.0.mumtazia"
+    "berkas": "mumtazia-lokal-1.22.1.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.22.0.mumtazia"
+    "berkas": "mumtazia-server-1.22.1.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.22.0.apk.sandi",
-    "sha256": "d94c43bd40d3c19e3b3a9b2b5e96ee39f06d571e1925e293464aaaab630730d4"
+    "berkas": "mumtazia-kasir-1.22.1.apk.sandi",
+    "sha256": "d8006b95bc37d1772f21482f15cc566cba66796b339ceb0e7dfcfc4ccc1a5ce4"
   }
 }
