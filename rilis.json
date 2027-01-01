@@ -1,18 +1,18 @@
 {
-  "versi": "1.21.1",
+  "versi": "1.22.0",
   "tanggal": "2027-01-01",
   "catatan": [
-    "Isian stok di formulir produk dipindah ke atas, tepat di bawah harga.",
-    "Stok sekarang bisa diubah langsung dari tombol Ubah di data produk, dan tercatat di riwayat stok."
+    "Notifikasi versi baru: muncul di lonceng, dan di layar perangkat bila notifikasi layar diaktifkan. Ketuk untuk melihat isinya dan memperbarui.",
+    "Versi baru diperiksa setiap 6 jam selama aplikasi terbuka, sebelumnya sehari sekali."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.21.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.22.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.21.1.mumtazia"
+    "berkas": "mumtazia-server-1.22.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.21.1.apk.sandi",
-    "sha256": "89b3128e7a06a609968930cf51605d9dffb4151daf820d0a1fe952c865d3f8d3"
+    "berkas": "mumtazia-kasir-1.22.0.apk.sandi",
+    "sha256": "d94c43bd40d3c19e3b3a9b2b5e96ee39f06d571e1925e293464aaaab630730d4"
   }
 }
