@@ -1,17 +1,19 @@
 {
-  "versi": "1.22.1",
-  "tanggal": "2027-01-01",
+  "versi": "1.23.0",
+  "tanggal": "2027-01-02",
   "catatan": [
-    "Logo toko di struk sekarang berbentuk bulat, di layar maupun hasil cetak. Tulisan panjang dikecilkan supaya tidak terpotong."
+    "Cetak faktur: buka sebuah nota di Transaksi lalu ketuk Faktur, atau langsung setelah pembayaran. Ukuran A4 atau setengah A4, dan bisa disimpan sebagai PDF.",
+    "Faktur memuat data pembeli, jatuh tempo, terbilang, sisa tagihan, rekening toko, dan tempat tanda tangan.",
+    "Cadangan di Google Drive dibatasi, awalnya paling banyak 7. Pilih 3, 7, 14, atau 30 di halaman Cadangan data. Yang lama pindah ke Sampah Google Drive dan terhapus setelah 30 hari."
   ],
   "lokal": {
-    "berkas": "mumtazia-lokal-1.22.1.mumtazia"
+    "berkas": "mumtazia-lokal-1.23.0.mumtazia"
   },
   "server": {
-    "berkas": "mumtazia-server-1.22.1.mumtazia"
+    "berkas": "mumtazia-server-1.23.0.mumtazia"
   },
   "apk": {
-    "berkas": "mumtazia-kasir-1.22.1.apk.sandi",
-    "sha256": "d8006b95bc37d1772f21482f15cc566cba66796b339ceb0e7dfcfc4ccc1a5ce4"
+    "berkas": "mumtazia-kasir-1.23.0.apk.sandi",
+    "sha256": "fb72c1b97855d130bfa8ba8dabd8e315a589e898975fee36eca1f0798809ed09"
   }
 }
